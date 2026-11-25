@@ -2,6 +2,16 @@
   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
   "announcements": [
     {
+      "id": 5,
+      "title": "NX Paradox v4.5 — Llega NX Duo para jugar a distancia con un amigo",
+      "body": "Estrenamos NX Duo: comparte el multijugador local de tu Switch con un amigo que se une desde su PC, celular o tableta, aunque estén lejos.\n\n• 🎮 NX Duo · Beta: multijugador local a distancia\n• 📱 Tu amigo entra desde su PC, celular o tableta\n• 🪄 NX Duo listo en pocos clics\n• 🌆 Una entrada a la altura\n…y 11 cambios más.",
+      "date": "24 de Noviembre, 2026",
+      "type": "update",
+      "link": "https://testpilotx.net/nx-paradox/",
+      "key": "release-v4.5",
+      "version": "4.5"
+    },
+    {
       "id": 4,
       "title": "NX Paradox v4.4 — Conexión más resistente en cualquier red",
       "body": "NX Paradox ahora se adapta sola a redes con IPv4 o IPv6 inestables, así que conectarte al servidor funciona aunque tu internet tenga problemas en una de sus rutas.\n\n• 🌐 Conexión más resistente",
@@ -22,5 +32,5 @@
       "version": "4.3"
     }
   ],
-  "last_id": 4
+  "last_id": 5
 }
