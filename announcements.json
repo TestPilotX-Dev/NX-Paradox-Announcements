@@ -2,6 +2,16 @@
   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
   "announcements": [
     {
+      "id": 7,
+      "title": "NX Paradox v4.7 — Actualización de mantenimiento — Tus juegos en USB, como los dejaste",
+      "body": "Actualización de mantenimiento: Tus juegos en USB, como los dejaste, Tus datos de Nexus Manager, a salvo y NX Duo conecta desde cualquier PC.\n\n• 🎮 Tus juegos en USB, como los dejaste\n• 💾 Tus datos de Nexus Manager, a salvo\n• 🌎 NX Duo conecta desde cualquier PC\n• 🚀 NX Paradox abre en todas las PC",
+      "date": "10 de Diciembre, 2026",
+      "type": "update",
+      "link": "https://testpilotx.net/nx-paradox/",
+      "key": "release-v4.7",
+      "version": "4.7"
+    },
+    {
       "id": 6,
       "title": "NX Paradox v4.6 — Todo NX Paradox se mueve con fluidez",
       "body": "Rehicimos por dentro cómo se dibuja NX Paradox: la entrada, los módulos y los catálogos se mueven con fluidez y usan mucho menos procesador, sin quitar nada de lo visual.\n\n• 🎬 Mira cómo funciona NX Duo\n• ⚡ Todo se mueve con fluidez\n• 🖱️ Desplazamiento suave\n• 📥 NX Duo se prepara en cualquier PC\n…y 5 cambios más.",
@@ -42,5 +52,5 @@
       "version": "4.3"
     }
   ],
-  "last_id": 6
+  "last_id": 7
 }
