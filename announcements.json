@@ -2,6 +2,16 @@
   "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
   "announcements": [
     {
+      "id": 8,
+      "title": "NX Paradox v4.8 — Te conectas desde más redes",
+      "body": "NX Paradox ahora se conecta también en redes donde antes decía «No se pudo conectar con el servidor», como el internet compartido de algunos proveedores.\n\n• 🌐 Te conectas desde más redes",
+      "date": "11 de Diciembre, 2026",
+      "type": "update",
+      "link": "https://testpilotx.net/nx-paradox/",
+      "key": "release-v4.8",
+      "version": "4.8"
+    },
+    {
       "id": 7,
       "title": "NX Paradox v4.7 — Actualización de mantenimiento — Tus juegos en USB, como los dejaste",
       "body": "Actualización de mantenimiento: Tus juegos en USB, como los dejaste, Tus datos de Nexus Manager, a salvo y NX Duo conecta desde cualquier PC.\n\n• 🎮 Tus juegos en USB, como los dejaste\n• 💾 Tus datos de Nexus Manager, a salvo\n• 🌎 NX Duo conecta desde cualquier PC\n• 🚀 NX Paradox abre en todas las PC",
@@ -52,5 +62,5 @@
       "version": "4.3"
     }
   ],
-  "last_id": 7
+  "last_id": 8
 }
